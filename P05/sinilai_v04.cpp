@@ -119,4 +119,4 @@ int main() {
          << total_nilai / jumlah_mahasiswa << "\n";
 
     return 0;
-}
+}   

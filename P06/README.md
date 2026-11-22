@@ -1,3 +1,3 @@
 ### DEKLARASI AI
 
-Tidak menggunakan bantuan 
+Tidak menggunakan bantuan ai
