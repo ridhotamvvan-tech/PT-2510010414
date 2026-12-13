@@ -1,0 +1,9 @@
+
+=== Laboratorium Rekursi ===
+1. Faktorial dan deret
+2. Pangkat
+3. Palindrom
+4. Menara Hanoi
+5. Pencarian biner
+0. Selesai
+Pilihan: 
