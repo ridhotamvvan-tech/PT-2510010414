@@ -8,5 +8,6 @@
 "code-runner.runInTerminal": true,
 "code-runner.saveFileBeforeRun": true,
 "code-runner.terminalRoot": "/",
-"C_Cpp.debugShortcut": false
+"C_Cpp.debugShortcut": false,
+"liveServer.settings.port": 5501
 }
